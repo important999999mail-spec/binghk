@@ -1,0 +1,24 @@
+{
+  "title": "AC交流电机 AM-75",
+  "category": "Fan Motor 风扇电机",
+  "tag": "核心部件",
+  "image": "/img/products/motor-am75.jpg",
+  "model": "AM-75",
+  "description": "高效节能AC交流电机，适用于各类电风扇，铜线绕组，寿命长。",
+  "features": [
+    "纯铜线绕组",
+    "高效节能设计",
+    "低噪音运行",
+    "超长使用寿命",
+    "可定制电压规格"
+  ],
+  "specs": {
+    "voltage": "220V/110V",
+    "power": "60-75W",
+    "size": "71×16mm",
+    "material": "铜线+硅钢片",
+    "certification": "CE, UL"
+  },
+  "published": true,
+  "weight": 2
+}

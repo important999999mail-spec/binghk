@@ -1,0 +1,24 @@
+{
+  "title": "家用落地扇 LF-168",
+  "category": "Electric Fan 电风扇",
+  "tag": "核心产品",
+  "image": "/img/products/fan-lf168.jpg",
+  "model": "LF-168",
+  "description": "高性能家用落地扇，静音设计，三档风速调节，可摇头功能。",
+  "features": [
+    "16寸大风量设计",
+    "静音运行低于40dB",
+    "三档风速 + 摇头功能",
+    "可拆卸清洗",
+    "CE/CB认证"
+  ],
+  "specs": {
+    "voltage": "220V/50Hz",
+    "power": "50W",
+    "size": "16 inch (400mm)",
+    "material": "ABS+金属",
+    "certification": "CE, CB, RoHS"
+  },
+  "published": true,
+  "weight": 1
+}

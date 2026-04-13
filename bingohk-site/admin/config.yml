@@ -1,0 +1,47 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "img/products"
+public_folder: "/img/products"
+
+collections:
+  # 产品集合
+  - name: "products"
+    label: "产品管理"
+    folder: "_data/products"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "产品名称", name: "title", widget: "string" }
+      - { label: "产品分类", name: "category", widget: "select", options: ["Electric Fan 电风扇", "Fan Motor 风扇电机", "Fan Parts 风扇配件", "其他"], required: true }
+      - { label: "产品类型标签", name: "tag", widget: "select", options: ["核心产品", "核心部件", "配件供应", "新品"] }
+      - { label: "产品图片", name: "image", widget: "image", required: false }
+      - { label: "型号", name: "model", widget: "string", required: false }
+      - { label: "产品描述", name: "description", widget: "text" }
+      - { label: "产品特点", name: "features", widget: "list", field: { label: "特点", name: "feature", widget: "string" } }
+      - { label: "产品规格", name: "specs", widget: "object", fields: [
+          { label: "电压", name: "voltage", widget: "string", required: false },
+          { label: "功率", name: "power", widget: "string", required: false },
+          { label: "尺寸", name: "size", widget: "string", required: false },
+          { label: "材质", name: "material", widget: "string", required: false },
+          { label: "认证", name: "certification", widget: "string", required: false }
+        ]}
+      - { label: "是否显示", name: "published", widget: "boolean", default: true }
+      - { label: "排序权重", name: "weight", widget: "number", default: 0 }
+
+  # 公司信息
+  - name: "settings"
+    label: "网站设置"
+    files:
+      - label: "公司信息"
+        name: "company"
+        file: "_data/settings/company.json"
+        fields:
+          - { label: "公司全称", name: "name", widget: "string" }
+          - { label: "公司简介", name: "description", widget: "text" }
+          - { label: "联系电话", name: "phone", widget: "string" }
+          - { label: "邮箱", name: "email", widget: "string" }
+          - { label: "地址", name: "address", widget: "string" }
+          - { label: "WhatsApp", name: "whatsapp", widget: "string", required: false }
+          - { label: "WeChat", name: "wechat", widget: "string", required: false }
